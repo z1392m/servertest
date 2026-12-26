@@ -55,7 +55,8 @@ def build(repo, tag, source, output):
         "patch_version": 0,
         "version_name": "dev-only",
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "notes": "Test assets only. This manifest is not a production ROS Eternal update.",
+        "notes": "Test Server — development-only files; not a production ROS Eternal update.",
+        "features": ["Test Server"],
         "assets": assets,
     }
     output.parent.mkdir(parents=True, exist_ok=True)
