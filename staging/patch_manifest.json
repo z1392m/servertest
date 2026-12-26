@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "channel": "development",
+  "version_name": "dev-only",
+  "patch_version": 0,
+  "notes": "Placeholder. Run the development release workflow to populate verified asset URLs.",
+  "assets": []
+}
