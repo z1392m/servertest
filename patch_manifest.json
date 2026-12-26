@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "patch_version": 340,
+  "version_name": "1.0.52",
+  "updated_at": "2026-12-26T02:58:30Z",
+  "notes": "p340: RyomenX/Aether anti-cheat hardening in ros_shield.py + anti-neutering cross-check in parity_patches.py + v1.0.52 Shield native APK (Build 54).",
+  "release_notes": "v1.0.50 SG Direct-Connect & Login Reliability Update: updates native bridge & login direct-IP fallback from legacy PH IP to live DDoS-protected SG Lobby (143.14.88.9) with improved 5s/10s mobile timeouts (fixes 'Cannot reach server' on stale ISP DNS), cleans stale cached IPs, and bundles p289 Map 700 FPS optimizations.",
+  "features": [
+    "Updated native bridge PH/SG endpoints & direct-IP sign-in fallback to eliminate 'Failed to connect to server' errors on stale ISP DNS.",
+    "Bundled p288 deep Android Map 700 FPS optimizations: O(1) entity teardown, tall-screen HWC height caps (640p/720p), low-end 5x5 chunks & SFX culling.",
+    "Includes combat-safe visibility pump, O(1) FOV cache, and result screen Dan/Rank overlap fix."
+  ],
+  "apk": {
+    "version": "1.0.52",
+    "build": 54,
+    "version_code": 1129818,
+    "mandatory": false,
+    "url": "https://dl.roseternal.com/mobile/ros-mobile-v1.0.52.apk?v=6d017a01-b54",
+    "size": 107086899,
+    "md5": "6d017a01e7dc72cf37fc0d40161b1eb8",
+    "sha256": "10925b2671856df6fe8f42f57aef36d0815b54c28f7d89ba75ad1f8c0e90fd2f",
+    "notes": "v1.0.52 (Build 54): Upgraded ROS Shield native bridge with RyomenX/Aether/Kernel detection, deterministic libclient.so .text integrity attestation, and p340 anti-tamper OTA."
+  },
+  "obbs": [
+    {
+      "key": "main",
+      "name": "main.1129767.com.roseternal.mobile.obb",
+      "url": "https://dl.roseternal.com/mobile/main.1129767.com.roseternal.mobile.obb",
+      "size": 2034576636,
+      "md5": "f6c27c1617ed4c25bdd03625131d9a3a"
+    },
+    {
+      "key": "patch",
+      "name": "patch.1129767.com.roseternal.mobile.obb",
+      "url": "https://dl.roseternal.com/mobile/patch.1129767.com.roseternal.mobile.obb",
+      "size": 1658016037,
+      "md5": "bc360bac30e4d191c8eec4c85044a5b8"
+    }
+  ],
+  "hot_patches": [
+    {
+      "name": "assets.npk",
+      "target": "doc/assets.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/assets.npk?v=a5782973",
+      "size": 21704,
+      "md5": "a5782973f1c0cba14d8f840fc77678d5",
+      "sha256": "38b2a9245a916e444af5db3d61eb27f3b41d23777a74800ed642a13cc99806ff"
+    },
+    {
+      "name": "character.npk",
+      "target": "doc/res/character.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/character.npk?v=f59eab6e",
+      "size": 3323961,
+      "md5": "f59eab6e813c887982cb7149555afd96",
+      "sha256": "eebec60cc97a2b28525fca329d4249c67cc7f6c4b26e0c50b474edb31daa86b5"
+    },
+    {
+      "name": "ui.npk",
+      "target": "doc/res/ui.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/ui.npk?v=1f201b59",
+      "size": 741823,
+      "md5": "1f201b590f60311f903d1b3cf2ea6056",
+      "sha256": "557533e46f91ab7b5a818b2be47c82d83187fe837699c54f77a2c64831d1f778"
+    },
+    {
+      "name": "tps_new.fev",
+      "target": "doc/res/sound/sound_g89/tps_new.fev",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/tps_new.fev?v=8287bb04",
+      "size": 167904,
+      "md5": "8287bb0447b70810a4b0b2b283cd6de9",
+      "sha256": "c6e82d940529e806312bc87d61cf766ad229152179536de2f900ade53b1eb72f"
+    },
+    {
+      "name": "music_dj_loop.fsb",
+      "target": "doc/res/sound/sound_g89/music_dj_loop.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/music_dj_loop.fsb?v=c4c1dce8",
+      "size": 3020928,
+      "md5": "c4c1dce801111e5f7cf755f0ed28ff0c",
+      "sha256": "3efe51b06a1cfa282c0784a576bae8e7d9071872d1c193a79711231bd3f44c5d"
+    },
+    {
+      "name": "toy_roboradio.fsb",
+      "target": "doc/res/sound/toy_roboradio.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/toy_roboradio.fsb?v=706273c9",
+      "size": 4608128,
+      "md5": "706273c92440c0ad228bf716c4bfc561",
+      "sha256": "01e3cc15d2b942e02f67775283ca2d3a6c5b2acbc9354ccb921405caeacd0054"
+    },
+    {
+      "name": "ros_origin_budots.fsb",
+      "target": "doc/res/sound/sound_g89/ros_origin_budots.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_budots.fsb?v=0adbde73",
+      "size": 5488768,
+      "md5": "0adbde734659ca9e5f64dffe01a8ee84",
+      "sha256": "2f071a4d7e4df8afc608e3099db684226d77b8efb4021a17906ee28852cc98ec"
+    },
+    {
+      "name": "ros_origin_iwyb.fsb",
+      "target": "doc/res/sound/sound_g89/ros_origin_iwyb.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_iwyb.fsb?v=7873f812",
+      "size": 2853408,
+      "md5": "7873f812dba98b1b222daeba33a3a531",
+      "sha256": "3f2b6974acae63b3e18b1b320d3d5b2ee54a33df0a0491102374491abed2675e"
+    },
+    {
+      "name": "ros_origin_pnm.fsb",
+      "target": "doc/res/sound/sound_g89/ros_origin_pnm.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_pnm.fsb?v=aa2bd182",
+      "size": 6736384,
+      "md5": "aa2bd182e2f5d97b6807fa2d18b45cbd",
+      "sha256": "77c260d8e16cb93c20db3a4b32d96557d858beecfa7a9d5d5df939615e80046a"
+    },
+    {
+      "name": "ros_origin_hmab.fsb",
+      "target": "doc/res/sound/sound_g89/ros_origin_hmab.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_hmab.fsb?v=9a35a908",
+      "size": 3409184,
+      "md5": "9a35a90846089b3c2da8f41d8d3a0b19",
+      "sha256": "1dc9c51b1d051e9933f49cde790741ed34415d2075bf4621837b300d97cec7cc"
+    },
+    {
+      "name": "ros_origin_hallo.fsb",
+      "target": "doc/res/sound/sound_g89/ros_origin_hallo.fsb",
+      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_hallo.fsb?v=9bccf944",
+      "size": 11430528,
+      "md5": "9bccf9442395ddfbe0255960ba7a0ad4",
+      "sha256": "f6d501ce6065eb395bef448136a3091ff19fccdfa9f576e8309fcda89257dc8e"
+    },
+    {
+      "name": "fov.py",
+      "target": "ros_local/ros_eternal/fov.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fov.py?v=282-9b5f13a4",
+      "size": 71269,
+      "md5": "9b5f13a45cfa821a7f2a6e04aa850e00",
+      "sha256": "6edaebab712d859b25d6c3a13edfdba7b77293fbbcebff9713b711ea8747ede7"
+    },
+    {
+      "name": "holdscope.py",
+      "target": "ros_local/ros_eternal/holdscope.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/holdscope.py?v=321-aa6c22bf",
+      "size": 248640,
+      "md5": "aa6c22bfa428b4357834da716c6f8aa6",
+      "sha256": "d6ef8e1dc094b9cfcd333ca37218296c81d6100f8146f093f21cc43838abbf18"
+    },
+    {
+      "name": "autoreconnect.py",
+      "target": "ros_local/ros_eternal/autoreconnect.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/autoreconnect.py?v=322-89f0f877",
+      "size": 53685,
+      "md5": "89f0f877dd6835721c24ae76e87cb1d2",
+      "sha256": "52ee12321ef7a2bab5cdff420c7f54c02bc93f5c768d0c233f49f3f26c0e7db8"
+    },
+    {
+      "name": "crash_guards.py",
+      "target": "ros_local/ros_eternal/crash_guards.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crash_guards.py?v=172dd703",
+      "size": 979289,
+      "md5": "172dd703ca0a8d6f09c9a0bfce8829ca",
+      "sha256": "7eb79bc8fb4b289457d9389b11651a4527fd2371132317f2c822c6b7d4d5c6d7"
+    },
+    {
+      "name": "custom_huds.py",
+      "target": "ros_local/ros_eternal/custom_huds.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/custom_huds.py?v=83b4ddea",
+      "size": 993731,
+      "md5": "83b4ddea59552e6828e69a4a8848f082",
+      "sha256": "baa58d50fb7529da92a821d050a879ad6d6778dbb36785e695a3515ee4d7343e"
+    },
+    {
+      "name": "parity_patches.py",
+      "target": "ros_local/ros_eternal/parity_patches.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/parity_patches.py?v=340-74349688",
+      "size": 659193,
+      "md5": "74349688e43d887a862818d84f952724",
+      "sha256": "c3a0665b074fc016e56e2919637dc667702964ac3932ea9c42f31b0c4d47e03f"
+    },
+    {
+      "name": "camera_input_fixes.py",
+      "target": "ros_local/ros_eternal/camera_input_fixes.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/camera_input_fixes.py?v=31ce29b9",
+      "size": 297195,
+      "md5": "31ce29b93f6a62750dc3b089ba4084f3",
+      "sha256": "b32480e1c000d25935c947ffca4d36d8a7ed0dc4cae8771b092d230dd055f6d7"
+    },
+    {
+      "name": "voice.py",
+      "target": "ros_local/ros_eternal/voice.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/voice.py?v=296-59564107",
+      "size": 55133,
+      "md5": "5956410788b1758f1b7443601855c38a",
+      "sha256": "79a016e8c2f7bec0460f120283144cf449d6da2e50902d9b68ab28358afeedd8"
+    },
+    {
+      "name": "mobile_anticrash.py",
+      "target": "ros_local/ros_eternal/mobile_anticrash.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/mobile_anticrash.py?v=e0e2dfb8",
+      "size": 77108,
+      "md5": "e0e2dfb81693a7b5600cce800df84a39",
+      "sha256": "9cef52c035c0141b188da664681402835459ff25890b3216246d53b7b6b5dba0"
+    },
+    {
+      "name": "billboard_legcy_ktx",
+      "target": "doc/res/legcy/new_props/props/textures/xiutz_guanhgaopai01_juhua_d.ktx",
+      "url": "https://dl.roseternal.com/mobile/patches/billboard/xiutz_guanhgaopai01_juhua_d.ktx?v=bf1ee6fd",
+      "size": 174880,
+      "md5": "bf1ee6fd33c6426ac8823a8262c851f7",
+      "sha256": "3ca505da673ae88eeea8c26d6f4c36c4ed019ec37231de393ce618faf983a664"
+    },
+    {
+      "name": "billboard_model_ktx",
+      "target": "doc/res/model/new_props/props/textures/xiutz_guanhgaopai01_juhua_d.ktx",
+      "url": "https://dl.roseternal.com/mobile/patches/billboard/xiutz_guanhgaopai01_juhua_d.ktx?v=bf1ee6fd",
+      "size": 174880,
+      "md5": "bf1ee6fd33c6426ac8823a8262c851f7",
+      "sha256": "3ca505da673ae88eeea8c26d6f4c36c4ed019ec37231de393ce618faf983a664"
+    },
+    {
+      "name": "legcy.npk",
+      "target": "doc/res/legcy.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/dlc/legcy.npk?v=a643e72a",
+      "size": 207926995,
+      "md5": "a643e72ac95e3ba971ed9564b672cde2",
+      "sha256": "6f627a578b25a30cb4544428fc23a791c392f98363af20e3157ae186ca4944f0"
+    },
+    {
+      "name": "model.npk",
+      "target": "doc/res/model.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/billboard/model.npk?v=44afdf51",
+      "size": 146746,
+      "md5": "44afdf51d797b6c1e809888f3794a718",
+      "sha256": "94af580df997ae226f00dee158b66eaacb82503ad8f82130e46753cc178404ee"
+    },
+    {
+      "name": "emotemusic.py",
+      "target": "ros_local/ros_eternal/emotemusic.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/emotemusic.py?v=297-8b9a8f2b",
+      "size": 61979,
+      "md5": "8b9a8f2bea52e8aadd2a323295827002",
+      "sha256": "918a20ae73f0946c914b9d14b30000f53b141e94e6ee5b9e0909d93dc8187c3c"
+    },
+    {
+      "name": "chicken_grenade_icon.png",
+      "target": "ros_local/ros_eternal/chicken_grenade_icon.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/chicken_grenade_icon.png?v=233-cb3d7e37",
+      "size": 6335,
+      "md5": "cb3d7e371d81d129ce616be86a23253a",
+      "sha256": "2c5645fc0bf0916356a4f49f3e8fe491594da63169dd404cbb8e1afae3d6abc2"
+    },
+    {
+      "name": "chicken_grenade_pkg_icon.png",
+      "target": "ros_local/ros_eternal/chicken_grenade_pkg_icon.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/chicken_grenade_pkg_icon.png?v=233-21e7dcee",
+      "size": 3048,
+      "md5": "21e7dcee09502ae5c36ee77a4a259dde",
+      "sha256": "547cb7d40378d1bb71d33d20689efe5f8e77dfec8ea68b88abc7bb723bc760e9"
+    },
+    {
+      "name": "perf_opt.py",
+      "target": "ros_local/ros_eternal/perf_opt.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/perf_opt.py?v=302-3cd7bb4b",
+      "size": 76772,
+      "md5": "3cd7bb4b59ccf2850b349f6fef388bfc",
+      "sha256": "8030e6e283458e7986c92709d0c38695e1e8db81eee1eaeb5faf23d26a1709c0"
+    },
+    {
+      "name": "bg_loading_001.jpg",
+      "target": "doc/res/ui/images/loading/bg_loading_001.jpg",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bg_loading_001.jpg?v=233-44dc716d",
+      "size": 532034,
+      "md5": "44dc716d58b3b361c42829635caa20d1",
+      "sha256": "717e45c2bb94ed8f47f7e9425be11dd5d147534a371a2b2c983841ee1a9d8a78"
+    },
+    {
+      "name": "crosshair.py",
+      "target": "ros_local/ros_eternal/crosshair.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair.py?v=282-b5c6202f",
+      "size": 45267,
+      "md5": "b5c6202f097333447961dc8457ed1f26",
+      "sha256": "0814886c27e42f3443e46cd40aeeaa1c8b23a7e5d5fc825a3afd539481dbe70a"
+    },
+    {
+      "name": "crosshair_ui.py",
+      "target": "ros_local/ros_eternal/crosshair_ui.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair_ui.py?v=282-c9c457bf",
+      "size": 51434,
+      "md5": "c9c457bf11acc181796fbe0bcd22c4a0",
+      "sha256": "3fa32045666f0f404967b154585876755539bad3b3b772a42f8dd05d6e443d07"
+    },
+    {
+      "name": "bloodcolor.py",
+      "target": "ros_local/ros_eternal/bloodcolor.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor.py?v=282-594054bd",
+      "size": 50032,
+      "md5": "594054bd27f0439db018334895c5fef8",
+      "sha256": "79f1ee84e8e9bc891f0f5c5fbe59cfa849fc85ff07205ae4e2776a099cca0494"
+    },
+    {
+      "name": "bloodcolor_ui.py",
+      "target": "ros_local/ros_eternal/bloodcolor_ui.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor_ui.py?v=282-83409bab",
+      "size": 47992,
+      "md5": "83409bab895eb5f6c075515d019f7eeb",
+      "sha256": "10a5494bd9a734cfa1e0a0be4f7cb57fc51ef87e70f9cc82bc8641447d9e4dc7"
+    },
+    {
+      "name": "xmas4k_xiutz_winter.tl",
+      "target": "doc/res/scene/xiutz/xiutz_content/terrain/xiutz_winter.tl",
+      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/xiutz_winter.tl?v=233-15ad9ec1",
+      "size": 2240,
+      "md5": "15ad9ec184b8c33d963f2f9b291b355b",
+      "sha256": "2b3754d319263c40a1f7dbb839036ff57630ac46f711dcba03a22b41c3a82ca7"
+    },
+    {
+      "name": "xmas4k_ros_xmas_snow.ktx",
+      "target": "doc/res/textures/ros_xmas_snow.ktx",
+      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_snow.ktx?v=233-607ccb18",
+      "size": 174880,
+      "md5": "607ccb18910ee51da17e346357f60f15",
+      "sha256": "4227b520b3e49ee798e6530c6718a7002db4d9827ab91a6c28bc12e4ff474028"
+    },
+    {
+      "name": "xmas4k_shader.npk",
+      "target": "doc/res/shader.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/shader.npk?v=230-856aa24c",
+      "size": 75825,
+      "md5": "856aa24c4d18bcbffb9ff5f4aa33efbf",
+      "sha256": "076c47797d13e008e31d8910b58a4b65ee39cb5d30952b6f6b82a4bdb83564bf"
+    },
+    {
+      "name": "xmas4k_ros_xmas_sand_snow.ktx",
+      "target": "doc/res/textures/ros_xmas_sand_snow.ktx",
+      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_sand_snow.ktx?v=233-cb4a494d",
+      "size": 174880,
+      "md5": "cb4a494def2dc3c5f4729d6c1b1374a1",
+      "sha256": "1b68f77a64f5a4ece499937ac3ecdcae0f44000f6f5140ccb42afc73401376d9"
+    },
+    {
+      "name": "xmas4k_ros_xmas_stone_snow.ktx",
+      "target": "doc/res/textures/ros_xmas_stone_snow.ktx",
+      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_stone_snow.ktx?v=233-e299a30b",
+      "size": 174880,
+      "md5": "e299a30b819ce514d42b88da7b911306",
+      "sha256": "6d999495d0507777b2f9a0a98b14933accba5f9dcbba2efccfadbc39e34a8e4b"
+    },
+    {
+      "name": "ros_loadout_bg_hd.jpg",
+      "target": "doc/res/ui/images/loadout/ros_loadout_bg_hd.jpg",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_bg_hd.jpg?v=233-f27a85dd",
+      "size": 185994,
+      "md5": "f27a85dd39675a487522fda0f06dabb8",
+      "sha256": "9e7b69969afd7eb38077ae29fcf937e7ed73cf87d9b4a9da074cc77a92b1657d"
+    },
+    {
+      "name": "ros_loadout_xmas_garland_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_xmas_garland_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_xmas_garland_hd.png?v=233-58ca48ca",
+      "size": 153804,
+      "md5": "58ca48ca0594c7bbbdb0afbcf36894b9",
+      "sha256": "e9bc0d4c44fb4a9f214272cc10411455054632ef9216f9f960b3f4fbd602e1bf"
+    },
+    {
+      "name": "ros_loadout_card_sel_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_card_sel_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_card_sel_hd.png?v=233-21b0a621",
+      "size": 180411,
+      "md5": "21b0a621c8d698980325dc5d66ffa6f2",
+      "sha256": "9ec84f9dc895cbbf193a270f4ad09a5168d403f9278b7a016dd2fab650d692c4"
+    },
+    {
+      "name": "ros_loadout_card_idle_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_card_idle_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_card_idle_hd.png?v=233-af593108",
+      "size": 130417,
+      "md5": "af5931082f1a3d23f2f5e170bc9feba8",
+      "sha256": "471d78476bc9f0668ccf57a79ebd151207fa6e23e62d0faa3598f37110c60d17"
+    },
+    {
+      "name": "ros_loadout_btn_save_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_btn_save_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_btn_save_hd.png?v=233-19adee7b",
+      "size": 94969,
+      "md5": "19adee7b85904ccdf6bf80413456d242",
+      "sha256": "1c7d89002d52c5511b6fe589a758bf6d37080f78b66ad5622d63d25038228513"
+    },
+    {
+      "name": "ros_loadout_tab_sel_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_tab_sel_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_tab_sel_hd.png?v=233-fb295d3e",
+      "size": 38566,
+      "md5": "fb295d3e62bfe97d9bfa413c5c8394a6",
+      "sha256": "304999b524254fed7439fcf6dd0c5f3e3f344aee792ba320811a5e5d22060310"
+    },
+    {
+      "name": "ros_loadout_tab_idle_hd.png",
+      "target": "doc/res/ui/images/loadout/ros_loadout_tab_idle_hd.png",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_tab_idle_hd.png?v=233-53061cd7",
+      "size": 27788,
+      "md5": "53061cd7441f02ed7bf0e27085316207",
+      "sha256": "73e54425042ee62c35992ea9b41372b6094e0dcc7a583e9f929a1c6161367e58"
+    },
+    {
+      "name": "duel_island_pack.bin",
+      "target": "ros_local/ros_eternal/duel_island_pack.bin",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/duel_island_pack.bin?v=4a82e038",
+      "size": 352710,
+      "md5": "4a82e038bf721a608bb8debe993c3bbb",
+      "sha256": "4d7b6f830d07fc0959a272c048d462891916b1cf1d85a9ebb1eabb092e50fd89"
+    },
+    {
+      "name": "dev_crown_pack.bin",
+      "target": "ros_local/ros_eternal/dev_crown_pack.bin",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/dev_crown_pack.bin?v=233-66467115",
+      "size": 299010,
+      "md5": "66467115179f9539bdfed554dab83c35",
+      "sha256": "140d990000f2815f92c96d1c949490c942733446cb6623b2c6bcfd5361a6565d"
+    },
+    {
+      "name": "pinoy_tricycle_pack.bin",
+      "target": "ros_local/ros_eternal/pinoy_tricycle_pack.bin",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/pinoy_tricycle_pack.bin?v=241-7604f2a5",
+      "size": 2504844,
+      "md5": "7604f2a55ff0f6f412be3bd9d1eb4745",
+      "sha256": "b05f1c3127620d454da2ab5d63885353f24e99d2bb09d448c240176074e2bb98"
+    },
+    {
+      "name": "ros_eternal.npk",
+      "target": "ros_local/ros_eternal/ros_eternal.npk",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=340-63c8c629",
+      "md5": "63c8c6295cc446323a6e89635f0279ac",
+      "sha256": "3266446bf39aa0f372ff0e8169f3465d16664833909875c75f8a2b5031739236",
+      "size": 6343781
+    },
+    {
+      "name": "ros_poster_pre_beta.jpg",
+      "target": "doc/res/ui/ros_poster_pre_beta.jpg",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_poster_pre_beta.jpg?v=250-b2563911",
+      "size": 183110,
+      "md5": "b2563911cd532a03f5c09b733a967ed4",
+      "sha256": "d6e19a00f6640776a1c90c09e89ed47ff3dbe240faab6fe72cf17b382104d64b"
+    },
+    {
+      "name": "ros_poster_pre_beta_banner.jpg",
+      "target": "doc/res/ui/ros_poster_pre_beta_banner.jpg",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_poster_pre_beta_banner.jpg?v=250-8007427e",
+      "size": 60153,
+      "md5": "8007427e4ece6a132e906e9bd4802a48",
+      "sha256": "1ab709d7c63d6ae73d2743fc4723115b05f1d6ed9835b24c5ac28c7d3cc4f35f"
+    },
+    {
+      "name": "fps_diag.py",
+      "target": "ros_local/ros_eternal/fps_diag.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fps_diag.py?v=296-3275b1bf",
+      "md5": "3275b1bf16fcc8ca7d2432070402b5bf",
+      "sha256": "9aaceb81786d0f9416876d70cfd5ec501e8df21208639ccd7e233938150d0d27",
+      "size": 78646
+    },
+    {
+      "name": "server_channel.py",
+      "target": "ros_local/ros_eternal/server_channel.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/server_channel.py?v=ea2321a8",
+      "md5": "ea2321a81e45f7d19f00baff5eed288a",
+      "sha256": "e232edd2733d5d63c7380c5da81ddf0e3fdb2df002a5d300ac3926b26a60ac02",
+      "size": 58595
+    },
+    {
+      "name": "vehicle_skin_wheel.py",
+      "target": "ros_local/ros_eternal/vehicle_skin_wheel.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/vehicle_skin_wheel.py?v=7c6148cb",
+      "size": 147282,
+      "md5": "7c6148cb21967afacfe246b5d213fe70",
+      "sha256": "388e4fa9045a130fde4cebd8fdf153710828752c0190ac8b5a5d15cdb419b180"
+    },
+    {
+      "name": "ros_shield.py",
+      "target": "ros_local/ros_eternal/ros_shield.py",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_shield.py?v=340-9d82f2d8",
+      "size": 44120,
+      "md5": "9d82f2d8b06ef1edb50133a9e84b245e",
+      "sha256": "4a1fb76b03f8e39050cbfe9d35aab541823acb1717976811df30258a832c3f52"
+    }
+  ],
+  "version": "p336"
+}
