@@ -3,12 +3,12 @@
   "patch_version": 340,
   "version_name": "1.0.52",
   "updated_at": "2026-12-26T02:58:30Z",
-  "notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods.",
+  "notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
   "release_notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
   "features": [
-    "Updated native bridge PH/SG endpoints & direct-IP sign-in fallback to eliminate 'Failed to connect to server' errors on stale ISP DNS.",
-    "Bundled p288 deep Android Map 700 FPS optimizations: O(1) entity teardown, tall-screen HWC height caps (640p/720p), low-end 5x5 chunks & SFX culling.",
-    "Includes combat-safe visibility pump, O(1) FOV cache, and result screen Dan/Rank overlap fix."
+    "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
+    "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
+    "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods"
   ],
   "apk": {
     "version": "1.0.52",
