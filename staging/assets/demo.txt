@@ -1,0 +1,2 @@
+KERNELX01MODS development staging fixture.
+This file is a test artifact, not an official game asset.
