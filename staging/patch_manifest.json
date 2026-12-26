@@ -1,8 +1,18 @@
 {
   "schema": 1,
   "channel": "development",
-  "version_name": "dev-only",
   "patch_version": 0,
-  "notes": "Placeholder. Run the development release workflow to populate verified asset URLs.",
-  "assets": []
+  "version_name": "dev-only",
+  "updated_at": "2026-12-26T06:55:13+00:00",
+  "notes": "Test assets only. This manifest is not a production ROS Eternal update.",
+  "assets": [
+    {
+      "name": "demo.txt",
+      "target": "dev/demo.txt",
+      "url": "https://github.com/z1392m/servertest/releases/download/dev-test-v1/demo.txt",
+      "size": 101,
+      "md5": "561efabb8de223c9e830018c8916fca3",
+      "sha256": "5b0f479e30bc893b437466d545c3dcd4b29cc20f179576ca57707265117a6523"
+    }
+  ]
 }
