@@ -1,0 +1,60 @@
+name: Publish development-only assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Development release tag (must start with dev-)'
+        default: 'dev-test-v1'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-development-assets
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build verified test manifest
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          python3 scripts/build_staging_manifest.py \
+            --repo "$GITHUB_REPOSITORY" \
+            --tag "$RELEASE_TAG" \
+            --assets staging/assets \
+            --output staging/patch_manifest.json
+      - name: Publish test files to a prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" --prerelease \
+              --title "Development assets $RELEASE_TAG" \
+              --notes "Staging test data only. Not for production application updates."
+          fi
+          mapfile -d '' ASSETS < <(find staging/assets -type f -print0)
+          gh release upload "$RELEASE_TAG" "${ASSETS[@]}" --clobber
+          gh release upload "$RELEASE_TAG" staging/patch_manifest.json --clobber
+      - name: Commit development manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add staging/patch_manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update development test manifest"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
