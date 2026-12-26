@@ -4,7 +4,7 @@
   "patch_version": 0,
   "version_name": "dev-only",
   "updated_at": "2026-12-26T06:55:13+00:00",
-  "notes": "Test assets only. This manifest is not a production ROS Eternal update.",
+  "notes": "Test Server — development-only files; not a production ROS Eternal update.",
   "assets": [
     {
       "name": "demo.txt",
@@ -14,5 +14,8 @@
       "md5": "561efabb8de223c9e830018c8916fca3",
       "sha256": "5b0f479e30bc893b437466d545c3dcd4b29cc20f179576ca57707265117a6523"
     }
+  ],
+  "features": [
+    "Test Server"
   ]
 }
