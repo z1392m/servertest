@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "patch_version": 346,
-  "version_name": "1.0.52",
-  "updated_at": "2026-12-26T04:04:38Z",
+  "patch_version": 369,
+  "version_name": "1.0.53",
+  "updated_at": "2026-12-27T09:22:45Z",
   "notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
   "release_notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
   "features": [
@@ -10,7 +10,7 @@
     "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
     "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods"
   ],
-  "apk": {
+    "apk": {
     "version": "1.0.52",
     "build": 54,
     "version_code": 1129818,
@@ -26,47 +26,279 @@
     {
       "key": "main",
       "name": "main.1129767.com.roseternal.mobile.obb",
-      "url": "https://dl.roseternal.com/mobile/main.1129767.com.roseternal.mobile.obb",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/main.1129767.com.roseternal.mobile.obb",
       "size": 2034576636,
       "md5": "f6c27c1617ed4c25bdd03625131d9a3a"
     },
     {
       "key": "patch",
       "name": "patch.1129767.com.roseternal.mobile.obb",
-      "url": "https://dl.roseternal.com/mobile/patch.1129767.com.roseternal.mobile.obb",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/patch.1129767.com.roseternal.mobile.obb",
       "size": 1658016037,
       "md5": "bc360bac30e4d191c8eec4c85044a5b8"
     }
   ],
   "hot_patches": [
     {
-      "name": "assets.npk",
-      "target": "doc/assets.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/assets.npk?v=a5782973",
-      "size": 21704,
-      "md5": "a5782973f1c0cba14d8f840fc77678d5",
-      "sha256": "38b2a9245a916e444af5db3d61eb27f3b41d23777a74800ed642a13cc99806ff"
+      "name": "female_female.gim",
+      "target": "doc/res/character/dataosha_female/female.gim",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/female.gim",
+      "size": 176013,
+      "md5": "f493522b96f0199f731d37eb28854857",
+      "sha256": "e77c0552e1f1d3f76d6f0857921987f66bee011ee952723a12be72734c325232"
     },
     {
-      "name": "character.npk",
-      "target": "doc/res/character.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/character.npk?v=f59eab6e",
-      "size": 3323961,
-      "md5": "f59eab6e813c887982cb7149555afd96",
-      "sha256": "eebec60cc97a2b28525fca329d4249c67cc7f6c4b26e0c50b474edb31daa86b5"
+      "name": "female_female.gis",
+      "target": "doc/res/character/dataosha_female/female.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/female.gis",
+      "size": 4036930,
+      "md5": "531e59fe4d09ff4181e2776efe56335d",
+      "sha256": "31fd7295e969b28785153f34bc645228f2f9470e87ab51006b924b36e3330f39"
     },
     {
-      "name": "ui.npk",
-      "target": "doc/res/ui.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/ui.npk?v=1f201b59",
-      "size": 741823,
-      "md5": "1f201b590f60311f903d1b3cf2ea6056",
-      "sha256": "557533e46f91ab7b5a818b2be47c82d83187fe837699c54f77a2c64831d1f778"
+      "name": "female_dance_4.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/dance_4.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/c832d007fe2fa83b-dance_4.gis",
+      "size": 575823,
+      "md5": "d51f8ba84142fc80dc5000bf2c6bb90d",
+      "sha256": "9b8ede1ce57475b9963ecc845b699d2a51847c6218d192ba9d8d948e9cedbcb2"
+    },
+    {
+      "name": "female_dance_5.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/dance_5.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/7cf0f19e13ee73d1-dance_5.gis",
+      "size": 173903,
+      "md5": "2d97bbc34b6a6b31ef7b316a1fd44768",
+      "sha256": "85fce4ca26a57b6b53774867d1406e70e630c386fd3574228bf91223fbba3624"
+    },
+    {
+      "name": "female_display_film_fighting.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/display_film_fighting.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ff6d3c9020228df3-display_film_fighting.gis",
+      "size": 234703,
+      "md5": "01a771071541a0f3e40d9f7ffa4cb855",
+      "sha256": "7a198a605dc0fcdfafd93453d171482562cc22718a7775c355ddb1ac95fed0c3"
+    },
+    {
+      "name": "female_display_film_hello.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/display_film_hello.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/796c227a5946fc3c-display_film_hello.gis",
+      "size": 155343,
+      "md5": "45f7205339c862068910f9a10cc835e2",
+      "sha256": "79f91c6b846e7e0aaeb5188464f8e9bc39bbaf7b3cd5ed56055df45ba52e2981"
+    },
+    {
+      "name": "female_new_year_02.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/new_year_02.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/a0757c942a51581e-new_year_02.gis",
+      "size": 146383,
+      "md5": "37e7ccc8878cd0a70f2c04bf9f872c20",
+      "sha256": "c7cdbdb21aaecd6a1623cd139657d56ebf3df4c7786ca0b7aca31021f3930c5b"
+    },
+    {
+      "name": "female_new_year_03.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/new_year_03.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/410675d25ca4399f-new_year_03.gis",
+      "size": 278863,
+      "md5": "9a38dcbf992e70e4d0209ebd1370da5d",
+      "sha256": "382473c8f4d6638ad8863976a1f695a747a736ca2616b9c66e8414918a1671f3"
+    },
+    {
+      "name": "female_new_year_04.gis",
+      "target": "doc/res/character/dataosha_female/female_gis/new_year_04.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/b4cea59ae27d5832-new_year_04.gis",
+      "size": 341263,
+      "md5": "981164ebe40fd93670f1555f1cd56bbc",
+      "sha256": "e3bba16c53b1cdb1b47b41ee9404fdd14604a32cdc1ae73107e7921814289422"
+    },
+    {
+      "name": "male_male.gim",
+      "target": "doc/res/character/dataosha_male/male.gim",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/male.gim",
+      "size": 307202,
+      "md5": "c8d5df8d617ce268f37e2447a0992b66",
+      "sha256": "5962cb11d067a74f592c5df1004d20767d309b65b032b7c005d5d81924700195"
+    },
+    {
+      "name": "male_male.gis",
+      "target": "doc/res/character/dataosha_male/male.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/male.gis",
+      "size": 4461754,
+      "md5": "3d4b7f79ccd81074bababe2a35f6a856",
+      "sha256": "9e2d73e429be920215b9f232ed3db1c2d2a7802e90346b4e85cd4878fc87fe46"
+    },
+    {
+      "name": "male_dance_4.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/dance_4.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/2f319e66396a6d8f-dance_4.gis",
+      "size": 575265,
+      "md5": "f9949c0b725c0a02853662c118d6d6d6",
+      "sha256": "9abdab8a2fd21ab09632163a78d333d9f17224beec2a1e1383bfc636aea36629"
+    },
+    {
+      "name": "male_dance_5.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/dance_5.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/8c77e292544600dd-dance_5.gis",
+      "size": 173345,
+      "md5": "98e5767217ea7b8d21a3f738ec207777",
+      "sha256": "43be6956e1bf063e4ea43e3bf3b17aeb144e63b2d8e0ad0a9f0a5b40b2203c1f"
+    },
+    {
+      "name": "male_display_film_fighting.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/display_film_fighting.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/24ba9bbe65945aed-display_film_fighting.gis",
+      "size": 234145,
+      "md5": "7e80b3a5795d9b0e4006aa567419fa56",
+      "sha256": "370999837315314b9954839bc0fef5837be0c998e57fb877c93a84392b9c35ce"
+    },
+    {
+      "name": "male_display_film_hello.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/display_film_hello.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/9cde1520e793050b-display_film_hello.gis",
+      "size": 154785,
+      "md5": "2d3f614656e6cb4efcdc872441d0d16e",
+      "sha256": "14041b8ba476d80b89f6e5f48986554640e8b74737f62740e0ba633b8fbe9ea3"
+    },
+    {
+      "name": "male_new_year_02.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/new_year_02.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/c14e8fe6396c8e26-new_year_02.gis",
+      "size": 145825,
+      "md5": "1ff103af0062b7afe3f2c6cb06d22836",
+      "sha256": "9db20566052757d240cad65aded9cdca3a1d48a18c8219f2e133558bc35d12aa"
+    },
+    {
+      "name": "male_new_year_03.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/new_year_03.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/713a8a7c8d18ec77-new_year_03.gis",
+      "size": 278305,
+      "md5": "2ada8b829365c6c61e006a057fb24ade",
+      "sha256": "25fa18dc4219d17786e1f328ca97ba9a8b7c3b8654d153fd6a7262660be884f4"
+    },
+    {
+      "name": "male_new_year_04.gis",
+      "target": "doc/res/character/dataosha_male/male_gis/new_year_04.gis",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/3f4b694bccb3359b-new_year_04.gis",
+      "size": 340705,
+      "md5": "f794bdeffaa2f63e956d73482dd8b611",
+      "sha256": "68174a3d02c596698cdb544f329f218b86b66f09de04e271a20e2367c8074b6f"
+    },
+    {
+      "name": "ros_origin_brazilian_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_brazilian_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_brazilian_f.png",
+      "size": 52587,
+      "md5": "7de17e66520a88f34fb73dc1b68c3828",
+      "sha256": "ba48b67a8e72fefe3d1f5955b60c6ae6e0bf18fefc7c593b451f966fb44593e7"
+    },
+    {
+      "name": "ros_origin_brazilian_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_brazilian_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_brazilian_m.png",
+      "size": 52501,
+      "md5": "5ec597a6ef3f6a4c687c6673d5832b59",
+      "sha256": "df992d6f6aac7ff8800e8abf5f98918ab70fb047ce9be565983a5b229baca3b3"
+    },
+    {
+      "name": "ros_origin_budots_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_budots_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_budots_f.png",
+      "size": 53453,
+      "md5": "cc9ecc6eb3cbd032b2aff0427533b7b4",
+      "sha256": "d6afe2dc6454bb4bbd76e6b9625c2570fc314421df0a410c20aea8bf40701fab"
+    },
+    {
+      "name": "ros_origin_budots_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_budots_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_budots_m.png",
+      "size": 52771,
+      "md5": "e8dee071c47fbb0bcedb0b9f0c93a394",
+      "sha256": "ae90a1f2c58aa853d17ca135c3e645bc75cb8508d4234bfe14e1cffb4df6d1a2"
+    },
+    {
+      "name": "ros_origin_dinorobo_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_dinorobo_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_dinorobo_f.png",
+      "size": 53404,
+      "md5": "9ab0ab84dac644f44c0bbf4d6d79deee",
+      "sha256": "731af76c591e44c801cf95ba5ce8d89e4d997cdd25f68dbd588d6c4e619aca27"
+    },
+    {
+      "name": "ros_origin_dinorobo_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_dinorobo_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_dinorobo_m.png",
+      "size": 53285,
+      "md5": "21185dcf51a951bf50bc8dc30e7563c3",
+      "sha256": "09d5c04a45fd0896e87df7832d3b28064adb2cba1bf5799bae9781a6b5e35f44"
+    },
+    {
+      "name": "ros_origin_hallo_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_hallo_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hallo_f.png",
+      "size": 53412,
+      "md5": "43ecde3bdfd4b8ec5ff6842c82ec685a",
+      "sha256": "796ee1e6c18589ca07e431bcce60ff6845eb668883be401100130dc073ea4077"
+    },
+    {
+      "name": "ros_origin_hallo_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_hallo_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hallo_m.png",
+      "size": 53553,
+      "md5": "24f8f059adfae10f755598b7f37b4b9c",
+      "sha256": "f75e04d1087526ac0ede2d79923ef3cbc5ddcf96079830cb642e4935b3aa3a51"
+    },
+    {
+      "name": "ros_origin_hmab_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_hmab_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hmab_f.png",
+      "size": 51540,
+      "md5": "bd88754b88389721a4a789968b5f4f14",
+      "sha256": "628e703726f53f764a9a7f1f316de922f1d0bc854ba5c717924f42375f4c2458"
+    },
+    {
+      "name": "ros_origin_hmab_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_hmab_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hmab_m.png",
+      "size": 52061,
+      "md5": "700b24bc439c6642a40e3108782720b6",
+      "sha256": "2deb450bcba7e77d2ad52bed77e9c82c35143a0d5d9458374094dbbcd19d473d"
+    },
+    {
+      "name": "ros_origin_iwyb_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_iwyb_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_iwyb_f.png",
+      "size": 54290,
+      "md5": "cdd398b364d919caa2928ede9d4d915f",
+      "sha256": "a878199b8110f083e008416d29d2d5c0f27b66cba07b0053cb5247a0cd09a618"
+    },
+    {
+      "name": "ros_origin_iwyb_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_iwyb_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_iwyb_m.png",
+      "size": 53990,
+      "md5": "acb8b82429768a95897c363238076a7b",
+      "sha256": "1729223fcc67b4573a9f7147a0f3a0cfacf3b94c40be6582ad06dd712a7ee639"
+    },
+    {
+      "name": "ros_origin_pnm_f.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_pnm_f.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_pnm_f.png",
+      "size": 52172,
+      "md5": "d40c270a91c37c2e1e07172f99f2ac1f",
+      "sha256": "e5aadd7f7ecabd6652272757bbe17271f79dd1dbea7add8c57101cf1c730df9d"
+    },
+    {
+      "name": "ros_origin_pnm_m.png",
+      "target": "doc/res/ui/images/dts_appearance/pose/ros_origin_pnm_m.png",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_pnm_m.png",
+      "size": 52388,
+      "md5": "f27562b4d2bf02de24423c2be5829452",
+      "sha256": "87fbca04a2c4b54665f77418963ed14def74d253b03d1766cd2285ffd31927c1"
     },
     {
       "name": "tps_new.fev",
       "target": "doc/res/sound/sound_g89/tps_new.fev",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/tps_new.fev?v=8287bb04",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/tps_new.fev",
       "size": 167904,
       "md5": "8287bb0447b70810a4b0b2b283cd6de9",
       "sha256": "c6e82d940529e806312bc87d61cf766ad229152179536de2f900ade53b1eb72f"
@@ -74,7 +306,7 @@
     {
       "name": "music_dj_loop.fsb",
       "target": "doc/res/sound/sound_g89/music_dj_loop.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/music_dj_loop.fsb?v=c4c1dce8",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/music_dj_loop.fsb",
       "size": 3020928,
       "md5": "c4c1dce801111e5f7cf755f0ed28ff0c",
       "sha256": "3efe51b06a1cfa282c0784a576bae8e7d9071872d1c193a79711231bd3f44c5d"
@@ -82,7 +314,7 @@
     {
       "name": "toy_roboradio.fsb",
       "target": "doc/res/sound/toy_roboradio.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/toy_roboradio.fsb?v=706273c9",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/toy_roboradio.fsb",
       "size": 4608128,
       "md5": "706273c92440c0ad228bf716c4bfc561",
       "sha256": "01e3cc15d2b942e02f67775283ca2d3a6c5b2acbc9354ccb921405caeacd0054"
@@ -90,7 +322,7 @@
     {
       "name": "ros_origin_budots.fsb",
       "target": "doc/res/sound/sound_g89/ros_origin_budots.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_budots.fsb?v=0adbde73",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_budots.fsb",
       "size": 5488768,
       "md5": "0adbde734659ca9e5f64dffe01a8ee84",
       "sha256": "2f071a4d7e4df8afc608e3099db684226d77b8efb4021a17906ee28852cc98ec"
@@ -98,7 +330,7 @@
     {
       "name": "ros_origin_iwyb.fsb",
       "target": "doc/res/sound/sound_g89/ros_origin_iwyb.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_iwyb.fsb?v=7873f812",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_iwyb.fsb",
       "size": 2853408,
       "md5": "7873f812dba98b1b222daeba33a3a531",
       "sha256": "3f2b6974acae63b3e18b1b320d3d5b2ee54a33df0a0491102374491abed2675e"
@@ -106,7 +338,7 @@
     {
       "name": "ros_origin_pnm.fsb",
       "target": "doc/res/sound/sound_g89/ros_origin_pnm.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_pnm.fsb?v=aa2bd182",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_pnm.fsb",
       "size": 6736384,
       "md5": "aa2bd182e2f5d97b6807fa2d18b45cbd",
       "sha256": "77c260d8e16cb93c20db3a4b32d96557d858beecfa7a9d5d5df939615e80046a"
@@ -114,7 +346,7 @@
     {
       "name": "ros_origin_hmab.fsb",
       "target": "doc/res/sound/sound_g89/ros_origin_hmab.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_hmab.fsb?v=9a35a908",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hmab.fsb",
       "size": 3409184,
       "md5": "9a35a90846089b3c2da8f41d8d3a0b19",
       "sha256": "1dc9c51b1d051e9933f49cde790741ed34415d2075bf4621837b300d97cec7cc"
@@ -122,7 +354,7 @@
     {
       "name": "ros_origin_hallo.fsb",
       "target": "doc/res/sound/sound_g89/ros_origin_hallo.fsb",
-      "url": "https://dl.roseternal.com/mobile/patches/dance/sound/sound_g89/ros_origin_hallo.fsb?v=9bccf944",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_origin_hallo.fsb",
       "size": 11430528,
       "md5": "9bccf9442395ddfbe0255960ba7a0ad4",
       "sha256": "f6d501ce6065eb395bef448136a3091ff19fccdfa9f576e8309fcda89257dc8e"
@@ -130,15 +362,15 @@
     {
       "name": "fov.py",
       "target": "ros_local/ros_eternal/fov.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fov.py?v=347-f55a49e3",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/fov.py",
       "size": 72100,
-      "md5": "f55a49e313df2dd6ef7645e4cf470908",
-      "sha256": "70ac994e06ee36c9d0682eee52b66476e335424b2909e4357f8dfdd83ab17cee"
+      "md5": "3ebb390db77a1c3498a1db9fc6c25c79",
+      "sha256": "a9cf971ab374c57e61798bb81bf114e6a285389f2df2c0483f4f762ae5465b1e"
     },
     {
       "name": "holdscope.py",
       "target": "ros_local/ros_eternal/holdscope.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/holdscope.py?v=347-fba2d376",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/holdscope.py",
       "size": 250485,
       "md5": "fba2d3761e29d654305d50cccf553ca4",
       "sha256": "f8da4d1cba5e291054e3fb29be16858f1e0d1fbd8fb4c01fe6da0a3acb3894e4"
@@ -146,63 +378,63 @@
     {
       "name": "autoreconnect.py",
       "target": "ros_local/ros_eternal/autoreconnect.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/autoreconnect.py?v=346-28140150",
-      "size": 54894,
-      "md5": "281401508a8d4c2df6a05c1d02d627ab",
-      "sha256": "f25df96782d3b2d146b0c9c8ed5bd0d25c5cd1ab3f3587d8b98c7125fcfb3865"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/autoreconnect.py",
+      "size": 56172,
+      "md5": "3096e2129b515f8dd7f1e6a6215c8eae",
+      "sha256": "9eda74d60aff9b31befc73c7a1c7c7e1a7e9a1283b31badb505a2934e182587f"
     },
     {
       "name": "crash_guards.py",
       "target": "ros_local/ros_eternal/crash_guards.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crash_guards.py?v=347-5af8a138",
-      "size": 988563,
-      "md5": "5af8a138bda1dce6e09cc87b4e81a27f",
-      "sha256": "520f164553c9356812f6ba4881726e67c9b20b9acd567f55f2bebeab5bc1786d"
+      "url": "https://github.com/z1392m/rostest/releases/download/mirror-51951752469-1/crash_guards.py",
+      "size": 939679,
+      "md5": "4a67232b702968190e2a187fbdb0c2a3",
+      "sha256": "d07539dabffa9f60c6fa780e05faeee0b46dbf20724a2b990881e4d90c8339bc"
     },
     {
       "name": "custom_huds.py",
       "target": "ros_local/ros_eternal/custom_huds.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/custom_huds.py?v=347-2d01f3aa",
-      "size": 997205,
-      "md5": "2d01f3aa7cc24d5b25a15d02bef42aa4",
-      "sha256": "6652b3715f246f94a185218766a71d5fac55256e37ea9d15b28924cebf812f96"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/custom_huds.py",
+      "size": 848765,
+      "md5": "53a696cfdc5822513bce1d487087dbd5",
+      "sha256": "9cbb6669adefbed85bc9467e34d3c4d0e96d29a7c5a448b0284f58d9db5ea07e"
     },
     {
       "name": "parity_patches.py",
       "target": "ros_local/ros_eternal/parity_patches.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/parity_patches.py?v=347-5c50c938",
-      "size": 668368,
-      "md5": "5c50c93884abbdd5f2811d6b5e70424a",
-      "sha256": "c1dd8afe8e771cde61cb2ebe1079fa12a10051bdad2e88fec31308c7585ccf9c"
+      "url": "https://github.com/z1392m/rostest/releases/download/mirror-51951752469-1/parity_patches.py",
+      "size": 669664,
+      "md5": "1edfcd0c042bc130f1f42f27062c873b",
+      "sha256": "ec77b990ae70d891523aad7aecc57c380f8c3e3f721f5457c45553b9a6b2c9ff"
     },
     {
       "name": "camera_input_fixes.py",
       "target": "ros_local/ros_eternal/camera_input_fixes.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/camera_input_fixes.py?v=31ce29b9",
-      "size": 297195,
-      "md5": "31ce29b93f6a62750dc3b089ba4084f3",
-      "sha256": "b32480e1c000d25935c947ffca4d36d8a7ed0dc4cae8771b092d230dd055f6d7"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/camera_input_fixes.py",
+      "size": 302346,
+      "md5": "67ac7266125ff3696b0591fef584fcc7",
+      "sha256": "c339625b4b30506812b19173fcf380ee8094dc988919703ad0b395420a96bcca"
     },
     {
       "name": "voice.py",
       "target": "ros_local/ros_eternal/voice.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/voice.py?v=296-59564107",
-      "size": 55133,
-      "md5": "5956410788b1758f1b7443601855c38a",
-      "sha256": "79a016e8c2f7bec0460f120283144cf449d6da2e50902d9b68ab28358afeedd8"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/voice.py",
+      "size": 55166,
+      "md5": "599c92425881e15a6b1f52ef179756c4",
+      "sha256": "f296fcc4b717adf9625803f0d05dc8e3dac094b8efa9a8255387fec015e56e8c"
     },
     {
       "name": "mobile_anticrash.py",
       "target": "ros_local/ros_eternal/mobile_anticrash.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/mobile_anticrash.py?v=347-172c3c23",
-      "size": 90673,
-      "md5": "172c3c23bf5821aa91c2f55193f97fc5",
-      "sha256": "5f46becfafb57331ef68e162618174171d59c82817639d5d5ad164eee36c2197"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/mobile_anticrash.py",
+      "size": 89232,
+      "md5": "f543637bf495351d759556437cdddce2",
+      "sha256": "c0a73d67e33a0bdfd7530e3048a8711f1a2dee1c2fb12473516fbac21c348925"
     },
     {
       "name": "billboard_legcy_ktx",
       "target": "doc/res/legcy/new_props/props/textures/xiutz_guanhgaopai01_juhua_d.ktx",
-      "url": "https://dl.roseternal.com/mobile/patches/billboard/xiutz_guanhgaopai01_juhua_d.ktx?v=bf1ee6fd",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/xiutz_guanhgaopai01_juhua_d.ktx",
       "size": 174880,
       "md5": "bf1ee6fd33c6426ac8823a8262c851f7",
       "sha256": "3ca505da673ae88eeea8c26d6f4c36c4ed019ec37231de393ce618faf983a664"
@@ -210,7 +442,7 @@
     {
       "name": "billboard_model_ktx",
       "target": "doc/res/model/new_props/props/textures/xiutz_guanhgaopai01_juhua_d.ktx",
-      "url": "https://dl.roseternal.com/mobile/patches/billboard/xiutz_guanhgaopai01_juhua_d.ktx?v=bf1ee6fd",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/xiutz_guanhgaopai01_juhua_d.ktx",
       "size": 174880,
       "md5": "bf1ee6fd33c6426ac8823a8262c851f7",
       "sha256": "3ca505da673ae88eeea8c26d6f4c36c4ed019ec37231de393ce618faf983a664"
@@ -218,23 +450,15 @@
     {
       "name": "legcy.npk",
       "target": "doc/res/legcy.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/dlc/legcy.npk?v=a643e72a",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/legcy.npk",
       "size": 207926995,
       "md5": "a643e72ac95e3ba971ed9564b672cde2",
       "sha256": "6f627a578b25a30cb4544428fc23a791c392f98363af20e3157ae186ca4944f0"
     },
     {
-      "name": "model.npk",
-      "target": "doc/res/model.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/billboard/model.npk?v=44afdf51",
-      "size": 146746,
-      "md5": "44afdf51d797b6c1e809888f3794a718",
-      "sha256": "94af580df997ae226f00dee158b66eaacb82503ad8f82130e46753cc178404ee"
-    },
-    {
       "name": "emotemusic.py",
       "target": "ros_local/ros_eternal/emotemusic.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/emotemusic.py?v=297-8b9a8f2b",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/emotemusic.py",
       "size": 61979,
       "md5": "8b9a8f2bea52e8aadd2a323295827002",
       "sha256": "918a20ae73f0946c914b9d14b30000f53b141e94e6ee5b9e0909d93dc8187c3c"
@@ -242,7 +466,7 @@
     {
       "name": "chicken_grenade_icon.png",
       "target": "ros_local/ros_eternal/chicken_grenade_icon.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/chicken_grenade_icon.png?v=233-cb3d7e37",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/chicken_grenade_icon.png",
       "size": 6335,
       "md5": "cb3d7e371d81d129ce616be86a23253a",
       "sha256": "2c5645fc0bf0916356a4f49f3e8fe491594da63169dd404cbb8e1afae3d6abc2"
@@ -250,7 +474,7 @@
     {
       "name": "chicken_grenade_pkg_icon.png",
       "target": "ros_local/ros_eternal/chicken_grenade_pkg_icon.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/chicken_grenade_pkg_icon.png?v=233-21e7dcee",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/chicken_grenade_pkg_icon.png",
       "size": 3048,
       "md5": "21e7dcee09502ae5c36ee77a4a259dde",
       "sha256": "547cb7d40378d1bb71d33d20689efe5f8e77dfec8ea68b88abc7bb723bc760e9"
@@ -258,7 +482,7 @@
     {
       "name": "perf_opt.py",
       "target": "ros_local/ros_eternal/perf_opt.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/perf_opt.py?v=302-3cd7bb4b",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/perf_opt.py",
       "size": 76772,
       "md5": "3cd7bb4b59ccf2850b349f6fef388bfc",
       "sha256": "8030e6e283458e7986c92709d0c38695e1e8db81eee1eaeb5faf23d26a1709c0"
@@ -266,7 +490,7 @@
     {
       "name": "bg_loading_001.jpg",
       "target": "doc/res/ui/images/loading/bg_loading_001.jpg",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bg_loading_001.jpg?v=233-44dc716d",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/bg_loading_001.jpg",
       "size": 532034,
       "md5": "44dc716d58b3b361c42829635caa20d1",
       "sha256": "717e45c2bb94ed8f47f7e9425be11dd5d147534a371a2b2c983841ee1a9d8a78"
@@ -274,7 +498,7 @@
     {
       "name": "crosshair.py",
       "target": "ros_local/ros_eternal/crosshair.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair.py?v=347-edb0fbc6",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/crosshair.py",
       "size": 45715,
       "md5": "edb0fbc6faad703b280e0e1ce453c896",
       "sha256": "4ec5fd478a43971792bbc90112b39bb8f16cfedff2e251de45d05e04e38d62c9"
@@ -282,7 +506,7 @@
     {
       "name": "crosshair_ui.py",
       "target": "ros_local/ros_eternal/crosshair_ui.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair_ui.py?v=347-87cb20bc",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/crosshair_ui.py",
       "size": 51958,
       "md5": "87cb20bcddf3066d5f61b743bd35a930",
       "sha256": "337d3587ac819e6d852916172a4dd39e51d4e2e07dac91310a4089d437cd1207"
@@ -290,7 +514,7 @@
     {
       "name": "bloodcolor.py",
       "target": "ros_local/ros_eternal/bloodcolor.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor.py?v=282-594054bd",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/bloodcolor.py",
       "size": 50032,
       "md5": "594054bd27f0439db018334895c5fef8",
       "sha256": "79f1ee84e8e9bc891f0f5c5fbe59cfa849fc85ff07205ae4e2776a099cca0494"
@@ -298,7 +522,7 @@
     {
       "name": "bloodcolor_ui.py",
       "target": "ros_local/ros_eternal/bloodcolor_ui.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor_ui.py?v=347-ae76f5e4",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/bloodcolor_ui.py",
       "size": 48516,
       "md5": "ae76f5e4b0c6bd42a265ebf8198272d7",
       "sha256": "efd9cffac16e38a81e0b28a3411d75b118fbd5c0ea57e0f4711d10e02996e116"
@@ -306,7 +530,7 @@
     {
       "name": "xmas4k_xiutz_winter.tl",
       "target": "doc/res/scene/xiutz/xiutz_content/terrain/xiutz_winter.tl",
-      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/xiutz_winter.tl?v=233-15ad9ec1",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/xiutz_winter.tl",
       "size": 2240,
       "md5": "15ad9ec184b8c33d963f2f9b291b355b",
       "sha256": "2b3754d319263c40a1f7dbb839036ff57630ac46f711dcba03a22b41c3a82ca7"
@@ -314,7 +538,7 @@
     {
       "name": "xmas4k_ros_xmas_snow.ktx",
       "target": "doc/res/textures/ros_xmas_snow.ktx",
-      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_snow.ktx?v=233-607ccb18",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_xmas_snow.ktx",
       "size": 174880,
       "md5": "607ccb18910ee51da17e346357f60f15",
       "sha256": "4227b520b3e49ee798e6530c6718a7002db4d9827ab91a6c28bc12e4ff474028"
@@ -322,7 +546,7 @@
     {
       "name": "xmas4k_ros_xmas_sand_snow.ktx",
       "target": "doc/res/textures/ros_xmas_sand_snow.ktx",
-      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_sand_snow.ktx?v=233-cb4a494d",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_xmas_sand_snow.ktx",
       "size": 174880,
       "md5": "cb4a494def2dc3c5f4729d6c1b1374a1",
       "sha256": "1b68f77a64f5a4ece499937ac3ecdcae0f44000f6f5140ccb42afc73401376d9"
@@ -330,7 +554,7 @@
     {
       "name": "xmas4k_ros_xmas_stone_snow.ktx",
       "target": "doc/res/textures/ros_xmas_stone_snow.ktx",
-      "url": "https://dl.roseternal.com/mobile/patches/xmas4k/ros_xmas_stone_snow.ktx?v=233-e299a30b",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_xmas_stone_snow.ktx",
       "size": 174880,
       "md5": "e299a30b819ce514d42b88da7b911306",
       "sha256": "6d999495d0507777b2f9a0a98b14933accba5f9dcbba2efccfadbc39e34a8e4b"
@@ -338,7 +562,7 @@
     {
       "name": "ros_loadout_bg_hd.jpg",
       "target": "doc/res/ui/images/loadout/ros_loadout_bg_hd.jpg",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_bg_hd.jpg?v=233-f27a85dd",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_bg_hd.jpg",
       "size": 185994,
       "md5": "f27a85dd39675a487522fda0f06dabb8",
       "sha256": "9e7b69969afd7eb38077ae29fcf937e7ed73cf87d9b4a9da074cc77a92b1657d"
@@ -346,7 +570,7 @@
     {
       "name": "ros_loadout_xmas_garland_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_xmas_garland_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_xmas_garland_hd.png?v=233-58ca48ca",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_xmas_garland_hd.png",
       "size": 153804,
       "md5": "58ca48ca0594c7bbbdb0afbcf36894b9",
       "sha256": "e9bc0d4c44fb4a9f214272cc10411455054632ef9216f9f960b3f4fbd602e1bf"
@@ -354,7 +578,7 @@
     {
       "name": "ros_loadout_card_sel_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_card_sel_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_card_sel_hd.png?v=233-21b0a621",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_card_sel_hd.png",
       "size": 180411,
       "md5": "21b0a621c8d698980325dc5d66ffa6f2",
       "sha256": "9ec84f9dc895cbbf193a270f4ad09a5168d403f9278b7a016dd2fab650d692c4"
@@ -362,7 +586,7 @@
     {
       "name": "ros_loadout_card_idle_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_card_idle_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_card_idle_hd.png?v=233-af593108",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_card_idle_hd.png",
       "size": 130417,
       "md5": "af5931082f1a3d23f2f5e170bc9feba8",
       "sha256": "471d78476bc9f0668ccf57a79ebd151207fa6e23e62d0faa3598f37110c60d17"
@@ -370,7 +594,7 @@
     {
       "name": "ros_loadout_btn_save_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_btn_save_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_btn_save_hd.png?v=233-19adee7b",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_btn_save_hd.png",
       "size": 94969,
       "md5": "19adee7b85904ccdf6bf80413456d242",
       "sha256": "1c7d89002d52c5511b6fe589a758bf6d37080f78b66ad5622d63d25038228513"
@@ -378,7 +602,7 @@
     {
       "name": "ros_loadout_tab_sel_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_tab_sel_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_tab_sel_hd.png?v=233-fb295d3e",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_tab_sel_hd.png",
       "size": 38566,
       "md5": "fb295d3e62bfe97d9bfa413c5c8394a6",
       "sha256": "304999b524254fed7439fcf6dd0c5f3e3f344aee792ba320811a5e5d22060310"
@@ -386,7 +610,7 @@
     {
       "name": "ros_loadout_tab_idle_hd.png",
       "target": "doc/res/ui/images/loadout/ros_loadout_tab_idle_hd.png",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_loadout_tab_idle_hd.png?v=233-53061cd7",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_loadout_tab_idle_hd.png",
       "size": 27788,
       "md5": "53061cd7441f02ed7bf0e27085316207",
       "sha256": "73e54425042ee62c35992ea9b41372b6094e0dcc7a583e9f929a1c6161367e58"
@@ -394,7 +618,7 @@
     {
       "name": "duel_island_pack.bin",
       "target": "ros_local/ros_eternal/duel_island_pack.bin",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/duel_island_pack.bin?v=4a82e038",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/duel_island_pack.bin",
       "size": 352710,
       "md5": "4a82e038bf721a608bb8debe993c3bbb",
       "sha256": "4d7b6f830d07fc0959a272c048d462891916b1cf1d85a9ebb1eabb092e50fd89"
@@ -402,7 +626,7 @@
     {
       "name": "dev_crown_pack.bin",
       "target": "ros_local/ros_eternal/dev_crown_pack.bin",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/dev_crown_pack.bin?v=233-66467115",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/dev_crown_pack.bin",
       "size": 299010,
       "md5": "66467115179f9539bdfed554dab83c35",
       "sha256": "140d990000f2815f92c96d1c949490c942733446cb6623b2c6bcfd5361a6565d"
@@ -410,7 +634,7 @@
     {
       "name": "pinoy_tricycle_pack.bin",
       "target": "ros_local/ros_eternal/pinoy_tricycle_pack.bin",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/pinoy_tricycle_pack.bin?v=241-7604f2a5",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/pinoy_tricycle_pack.bin",
       "size": 2504844,
       "md5": "7604f2a55ff0f6f412be3bd9d1eb4745",
       "sha256": "b05f1c3127620d454da2ab5d63885353f24e99d2bb09d448c240176074e2bb98"
@@ -418,15 +642,15 @@
     {
       "name": "ros_eternal.npk",
       "target": "ros_local/ros_eternal/ros_eternal.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=347-89b981a0",
-      "md5": "89b981a036a004dec2b4d45e72c5fa05",
-      "sha256": "234bfa795b9b413db1e1da7a0f2b9771279c9930160b6c770a60a0780b9838bf",
-      "size": 6367741
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=370-44a06c1e",
+      "md5": "44a06c1e2fdf7fbdf89359932bbaafcd",
+      "sha256": "430b5f65827c7bbd0694cf1e1cb8c05e8c9229c1289d5a3fdf8236ef96da4747",
+      "size": 4934893
     },
     {
       "name": "ros_poster_pre_beta.jpg",
       "target": "doc/res/ui/ros_poster_pre_beta.jpg",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_poster_pre_beta.jpg?v=250-b2563911",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_poster_pre_beta.jpg",
       "size": 183110,
       "md5": "b2563911cd532a03f5c09b733a967ed4",
       "sha256": "d6e19a00f6640776a1c90c09e89ed47ff3dbe240faab6fe72cf17b382104d64b"
@@ -434,7 +658,7 @@
     {
       "name": "ros_poster_pre_beta_banner.jpg",
       "target": "doc/res/ui/ros_poster_pre_beta_banner.jpg",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_poster_pre_beta_banner.jpg?v=250-8007427e",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/ros_poster_pre_beta_banner.jpg",
       "size": 60153,
       "md5": "8007427e4ece6a132e906e9bd4802a48",
       "sha256": "1ab709d7c63d6ae73d2743fc4723115b05f1d6ed9835b24c5ac28c7d3cc4f35f"
@@ -442,15 +666,15 @@
     {
       "name": "fps_diag.py",
       "target": "ros_local/ros_eternal/fps_diag.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fps_diag.py?v=344-efe8be71",
-      "md5": "efe8be71a439eee47b39fe5b2c3a1dcf",
-      "sha256": "1c64902cedcbaec5724f21f3effbe112ea4d34d2cc7ab4bb0dac2b6dbe63dbae",
-      "size": 78646
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/fps_diag.py",
+      "md5": "d6bb3facd40ff99ff431176112eac451",
+      "sha256": "9ee6bfc4be16a2b5e43a84c00a323f874633f6c876cf2ec83a8c882b06f9b07a",
+      "size": 79274
     },
     {
       "name": "server_channel.py",
       "target": "ros_local/ros_eternal/server_channel.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/server_channel.py?v=346-0e0addec",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/server_channel.py",
       "md5": "0e0addec4ac8cdbd793cb772064300f2",
       "sha256": "4dcbe5361b7e49c3682f51e9046b6977570e7636373aa16637e39f41475bd721",
       "size": 58593
@@ -458,10 +682,10 @@
     {
       "name": "vehicle_skin_wheel.py",
       "target": "ros_local/ros_eternal/vehicle_skin_wheel.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/vehicle_skin_wheel.py?v=347-011fbc25",
-      "size": 148958,
-      "md5": "011fbc2543d4d7ed7ebe1ba2ccde380b",
-      "sha256": "983d8f81812467c7ad1dd13e111368795a47c7aec931217b6a150069c35ffe44"
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/vehicle_skin_wheel.py",
+      "size": 162532,
+      "md5": "7240a793f9c59bf213aea9564e51a76c",
+      "sha256": "f8a30b8fb12c95d42a9ba35668c4f8cac9a82223e79c1742c0a113dae22e6a3e"
     },
     {
       "name": "ros_shield.py",
@@ -474,7 +698,7 @@
     {
       "name": "shader_default.npk",
       "target": "doc/res/shader_default.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/shader_default.npk?v=341-856aa24c",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/shader_default.npk",
       "md5": "856aa24c4d18bcbffb9ff5f4aa33efbf",
       "sha256": "076c47797d13e008e31d8910b58a4b65ee39cb5d30952b6f6b82a4bdb83564bf",
       "size": 75825
@@ -482,11 +706,123 @@
     {
       "name": "shader_potato.npk",
       "target": "doc/res/shader_potato.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/shader_potato.npk?v=341-8b727e12",
-      "md5": "8b727e129b1ead4fc41e45796288061d",
-      "sha256": "0f36fbefda3c409ebb19cd2fde198d016f1fa07f1c05c2f5068125c04608e531",
-      "size": 13767
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/shader_potato.npk",
+      "md5": "bd6a6b990e16efe0c648cf6f1175bcbe",
+      "sha256": "b1ddb4828441ee61402453105ed7ac885cd2f9559d4b5f4ceebeef59a79ceb28",
+      "size": 13577
+    },
+    {
+      "name": "landscape.nfx.json",
+      "target": "doc/res/shader/landscape.nfx.json",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/landscape.nfx.json",
+      "size": 562,
+      "md5": "b391e45ee5174ff9e42ea02b425820d6",
+      "sha256": "3bfcb93835541235523ffe4c160ee2c813db6c191f9ea6ca3f5dc74319911fc8"
+    },
+    {
+      "name": "landscape_gl.ps",
+      "target": "doc/res/shader/landscape_gl.ps",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/landscape_gl.ps",
+      "size": 4489,
+      "md5": "38802f092a898edb0ef4bd475c74c944",
+      "sha256": "4abb2ed0e21069e68e854ee24919fd1b08fb31d80f4d5cf938376e9beb138e4d"
+    },
+    {
+      "name": "lightmap.nfx",
+      "target": "doc/res/shader/lightmap.nfx",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/lightmap.nfx",
+      "size": 2826,
+      "md5": "2c527f71fe96167e3a17e2e2a55db706",
+      "sha256": "73b98079ef89e83c58de032165a46612fc326d7922e288bca65dd52b2e21d2c6"
+    },
+    {
+      "name": "lightmap.nfx.json",
+      "target": "doc/res/shader/lightmap.nfx.json",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/lightmap.nfx.json",
+      "size": 605,
+      "md5": "3ec78b966cddc539d59c8e36523212a6",
+      "sha256": "b06ea1c51a806b85605878ae1fd76c44c579781d744ab5bb1e440dd088df11f8"
+    },
+    {
+      "name": "lightmap_gl.ps",
+      "target": "doc/res/shader/lightmap_gl.ps",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/lightmap_gl.ps",
+      "size": 3760,
+      "md5": "28f6d07c5e1fc76af9653d60c0a9bb61",
+      "sha256": "48a21650123008ec8fa1369021b3e9ebeaffadbdba58cb1f55e928eae535c552"
+    },
+    {
+      "name": "meadow_base.nfx",
+      "target": "doc/res/shader/meadow_base.nfx",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_base.nfx",
+      "size": 2732,
+      "md5": "b30742ea2e4407e102d0ce6e2fa948f6",
+      "sha256": "0228998590906bbba0ba72601492362ac78047bcb5278e6bd8f408096d732176"
+    },
+    {
+      "name": "meadow_base.nfx.json",
+      "target": "doc/res/shader/meadow_base.nfx.json",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_base.nfx.json",
+      "size": 436,
+      "md5": "b85ae933c0ac492457d54a670f1f520b",
+      "sha256": "2d8e2a1577da8d24e1d17a09d616076f67471f2f00505d1f8380ef4de9309fbb"
+    },
+    {
+      "name": "meadow_base_gl.ps",
+      "target": "doc/res/shader/meadow_base_gl.ps",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_base_gl.ps",
+      "size": 6482,
+      "md5": "ec4c5fa185c2c7bff3f0d119cbfb7000",
+      "sha256": "ea841496371d6c9e85c424929f3dc9e226d5bfe57e8ee963bf67d5ba0d4f9c36"
+    },
+    {
+      "name": "meadow_lod.nfx",
+      "target": "doc/res/shader/meadow_lod.nfx",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_lod.nfx",
+      "size": 2730,
+      "md5": "433003b0f3c87471365e5ca370094acf",
+      "sha256": "09ef65056f62fcc86d425ecad6c1fbea0920386aa3156d3aeb85c266d0b3879d"
+    },
+    {
+      "name": "meadow_lod.nfx.json",
+      "target": "doc/res/shader/meadow_lod.nfx.json",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_lod.nfx.json",
+      "size": 436,
+      "md5": "c59291a514cc55abf42ada73d375c45b",
+      "sha256": "9ccc89859718d8b973f0448c2c6d74494c090447c53ae017d3687be4895ce266"
+    },
+    {
+      "name": "meadow_lod_gl.ps",
+      "target": "doc/res/shader/meadow_lod_gl.ps",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_lod_gl.ps",
+      "size": 6551,
+      "md5": "6d8c228fa1da675b6f8bfde43b645eba",
+      "sha256": "f9f3f0c9bd6f198481e65c904b92643efb40c7f094129a70d3a59214f545639b"
+    },
+    {
+      "name": "meadow_terrain_base_new.nfx",
+      "target": "doc/res/shader/meadow_terrain_base_new.nfx",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_terrain_base_new.nfx",
+      "size": 7433,
+      "md5": "c5664430b56c04c07a6d20c68efd8110",
+      "sha256": "c1e84fad5d38411cf4d85391df7ef98b13f34e567ce34ef20dc33f17b4e7b554"
+    },
+    {
+      "name": "meadow_terrain_base_new.nfx.json",
+      "target": "doc/res/shader/meadow_terrain_base_new.nfx.json",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_terrain_base_new.nfx.json",
+      "size": 1343,
+      "md5": "b4c98fa77fb8bf7264ecb9c152c878f3",
+      "sha256": "9ec1315460dfb8c38801913afaf1a58cc6ca4ac7cec418d670d94d3048f94474"
+    },
+    {
+      "name": "meadow_terrain_base_new_gl.ps",
+      "target": "doc/res/shader/meadow_terrain_base_new_gl.ps",
+      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/meadow_terrain_base_new_gl.ps",
+      "size": 65813,
+      "md5": "5e3b57ef5721fe848147d80b0254753a",
+      "sha256": "14ac81fb8947af45418b438835535ac98f3da37815cb0eb7b9c541ec245a2a89"
     }
   ],
-  "version": "p347"
+  "version": "p369"
 }
