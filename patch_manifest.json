@@ -378,10 +378,10 @@
     {
       "name": "autoreconnect.py",
       "target": "ros_local/ros_eternal/autoreconnect.py",
-      "url": "https://github.com/z1392m/rostest/releases/download/STABLE-SERVER/autoreconnect.py",
-      "size": 56172,
-      "md5": "3096e2129b515f8dd7f1e6a6215c8eae",
-      "sha256": "9eda74d60aff9b31befc73c7a1c7c7e1a7e9a1283b31badb505a2934e182587f"
+      "url": "https://github.com/z1392m/rostest/releases/download/NEW/autoreconnect.py",
+      "size": 59842,
+      "md5": "ecd6e7bcd062c6294b2e8fa7f01edcb2",
+      "sha256": "afd7a044b630435c3f515bbb3249f60bc8eb4aff326793de298ee6640fc75f4e"
     },
     {
       "name": "crash_guards.py",
@@ -642,10 +642,10 @@
     {
       "name": "ros_eternal.npk",
       "target": "ros_local/ros_eternal/ros_eternal.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=370-44a06c1e",
-      "md5": "44a06c1e2fdf7fbdf89359932bbaafcd",
-      "sha256": "430b5f65827c7bbd0694cf1e1cb8c05e8c9229c1289d5a3fdf8236ef96da4747",
-      "size": 4934893
+      "url": "https://github.com/z1392m/rostest/releases/download/NEW/ros_eternal.npk",
+      "size": 6474291,
+      "md5": "62aafe2f3de8ec4efb85fe8927796bcc",
+      "sha256": "a902c3a9a043f284ccb579b5cf2f6d16e46d38ad0215ccc7a8a2796caf31921d"
     },
     {
       "name": "ros_poster_pre_beta.jpg",
