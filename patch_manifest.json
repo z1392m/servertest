@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "patch_version": 341,
+  "patch_version": 346,
   "version_name": "1.0.52",
   "updated_at": "2026-12-26T04:04:38Z",
   "notes": "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods",
@@ -11,11 +11,11 @@
     "SERVER HIJACK ANTI-CHEAT DISABLED BY @kernelx01mods • TELEGRAM@kernelx01mods"
   ],
   "apk": {
-    "version": "1.0.51",
-    "build": 53,
-    "version_code": 1129817,
+    "version": "1.0.52",
+    "build": 54,
+    "version_code": 1129818,
     "mandatory": false,
-    "url": "https://dl.roseternal.com/mobile/ros-mobile-v1.0.52-b54.apk?v=6d017a01",
+    "url": "https://github.com/z1392m/rostest/releases/download/mirror-51913076185-1/ros-mobile-v1.0.52-b54.apk",
     "size": 107086899,
     "md5": "6d017a01e7dc72cf37fc0d40161b1eb8",
     "sha256": "10925b2671856df6fe8f42f57aef36d0815b54c28f7d89ba75ad1f8c0e90fd2f",
@@ -130,50 +130,50 @@
     {
       "name": "fov.py",
       "target": "ros_local/ros_eternal/fov.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fov.py?v=282-9b5f13a4",
-      "size": 71269,
-      "md5": "9b5f13a45cfa821a7f2a6e04aa850e00",
-      "sha256": "6edaebab712d859b25d6c3a13edfdba7b77293fbbcebff9713b711ea8747ede7"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fov.py?v=347-f55a49e3",
+      "size": 72100,
+      "md5": "f55a49e313df2dd6ef7645e4cf470908",
+      "sha256": "70ac994e06ee36c9d0682eee52b66476e335424b2909e4357f8dfdd83ab17cee"
     },
     {
       "name": "holdscope.py",
       "target": "ros_local/ros_eternal/holdscope.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/holdscope.py?v=341-a4c68548",
-      "size": 250024,
-      "md5": "a4c6854888ace32be543f034748b23b5",
-      "sha256": "2d6a3ea9c7622aec6600d15b14948f5736b512d64e00bee1708b7b4a42e3730d"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/holdscope.py?v=347-fba2d376",
+      "size": 250485,
+      "md5": "fba2d3761e29d654305d50cccf553ca4",
+      "sha256": "f8da4d1cba5e291054e3fb29be16858f1e0d1fbd8fb4c01fe6da0a3acb3894e4"
     },
     {
       "name": "autoreconnect.py",
       "target": "ros_local/ros_eternal/autoreconnect.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/autoreconnect.py?v=322-89f0f877",
-      "size": 53685,
-      "md5": "89f0f877dd6835721c24ae76e87cb1d2",
-      "sha256": "52ee12321ef7a2bab5cdff420c7f54c02bc93f5c768d0c233f49f3f26c0e7db8"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/autoreconnect.py?v=346-28140150",
+      "size": 54894,
+      "md5": "281401508a8d4c2df6a05c1d02d627ab",
+      "sha256": "f25df96782d3b2d146b0c9c8ed5bd0d25c5cd1ab3f3587d8b98c7125fcfb3865"
     },
     {
       "name": "crash_guards.py",
       "target": "ros_local/ros_eternal/crash_guards.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crash_guards.py?v=341-6a0cc05d",
-      "size": 980246,
-      "md5": "6a0cc05d26e0eb1f443c2ff1a5b7612b",
-      "sha256": "17eee8f6c7dc0b3fe10805b5fc8b80a6229b4ca35f8d38fd390c24df7b69ac30"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crash_guards.py?v=347-5af8a138",
+      "size": 988563,
+      "md5": "5af8a138bda1dce6e09cc87b4e81a27f",
+      "sha256": "520f164553c9356812f6ba4881726e67c9b20b9acd567f55f2bebeab5bc1786d"
     },
     {
       "name": "custom_huds.py",
       "target": "ros_local/ros_eternal/custom_huds.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/custom_huds.py?v=83b4ddea",
-      "size": 993731,
-      "md5": "83b4ddea59552e6828e69a4a8848f082",
-      "sha256": "baa58d50fb7529da92a821d050a879ad6d6778dbb36785e695a3515ee4d7343e"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/custom_huds.py?v=347-2d01f3aa",
+      "size": 997205,
+      "md5": "2d01f3aa7cc24d5b25a15d02bef42aa4",
+      "sha256": "6652b3715f246f94a185218766a71d5fac55256e37ea9d15b28924cebf812f96"
     },
     {
       "name": "parity_patches.py",
       "target": "ros_local/ros_eternal/parity_patches.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/parity_patches.py?v=341-77500f08",
-      "size": 665096,
-      "md5": "77500f08b8cdb086bd1b1a004149f8f6",
-      "sha256": "54f64be6681aeca4e3312230a18f181045020f2b729441f382eb16494400bea0"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/parity_patches.py?v=347-5c50c938",
+      "size": 668368,
+      "md5": "5c50c93884abbdd5f2811d6b5e70424a",
+      "sha256": "c1dd8afe8e771cde61cb2ebe1079fa12a10051bdad2e88fec31308c7585ccf9c"
     },
     {
       "name": "camera_input_fixes.py",
@@ -194,10 +194,10 @@
     {
       "name": "mobile_anticrash.py",
       "target": "ros_local/ros_eternal/mobile_anticrash.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/mobile_anticrash.py?v=e0e2dfb8",
-      "size": 77108,
-      "md5": "e0e2dfb81693a7b5600cce800df84a39",
-      "sha256": "9cef52c035c0141b188da664681402835459ff25890b3216246d53b7b6b5dba0"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/mobile_anticrash.py?v=347-172c3c23",
+      "size": 90673,
+      "md5": "172c3c23bf5821aa91c2f55193f97fc5",
+      "sha256": "5f46becfafb57331ef68e162618174171d59c82817639d5d5ad164eee36c2197"
     },
     {
       "name": "billboard_legcy_ktx",
@@ -274,18 +274,18 @@
     {
       "name": "crosshair.py",
       "target": "ros_local/ros_eternal/crosshair.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair.py?v=282-b5c6202f",
-      "size": 45267,
-      "md5": "b5c6202f097333447961dc8457ed1f26",
-      "sha256": "0814886c27e42f3443e46cd40aeeaa1c8b23a7e5d5fc825a3afd539481dbe70a"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair.py?v=347-edb0fbc6",
+      "size": 45715,
+      "md5": "edb0fbc6faad703b280e0e1ce453c896",
+      "sha256": "4ec5fd478a43971792bbc90112b39bb8f16cfedff2e251de45d05e04e38d62c9"
     },
     {
       "name": "crosshair_ui.py",
       "target": "ros_local/ros_eternal/crosshair_ui.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair_ui.py?v=282-c9c457bf",
-      "size": 51434,
-      "md5": "c9c457bf11acc181796fbe0bcd22c4a0",
-      "sha256": "3fa32045666f0f404967b154585876755539bad3b3b772a42f8dd05d6e443d07"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/crosshair_ui.py?v=347-87cb20bc",
+      "size": 51958,
+      "md5": "87cb20bcddf3066d5f61b743bd35a930",
+      "sha256": "337d3587ac819e6d852916172a4dd39e51d4e2e07dac91310a4089d437cd1207"
     },
     {
       "name": "bloodcolor.py",
@@ -298,10 +298,10 @@
     {
       "name": "bloodcolor_ui.py",
       "target": "ros_local/ros_eternal/bloodcolor_ui.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor_ui.py?v=282-83409bab",
-      "size": 47992,
-      "md5": "83409bab895eb5f6c075515d019f7eeb",
-      "sha256": "10a5494bd9a734cfa1e0a0be4f7cb57fc51ef87e70f9cc82bc8641447d9e4dc7"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/bloodcolor_ui.py?v=347-ae76f5e4",
+      "size": 48516,
+      "md5": "ae76f5e4b0c6bd42a265ebf8198272d7",
+      "sha256": "efd9cffac16e38a81e0b28a3411d75b118fbd5c0ea57e0f4711d10e02996e116"
     },
     {
       "name": "xmas4k_xiutz_winter.tl",
@@ -418,10 +418,10 @@
     {
       "name": "ros_eternal.npk",
       "target": "ros_local/ros_eternal/ros_eternal.npk",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=341-3143ae38",
-      "md5": "3143ae3855619e4dfe57c2c701abdcd2",
-      "sha256": "25506b983f3393badd87272ee9bb292b9ed938d518de495e148454ec8b450959",
-      "size": 6348514
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_eternal.npk?v=347-89b981a0",
+      "md5": "89b981a036a004dec2b4d45e72c5fa05",
+      "sha256": "234bfa795b9b413db1e1da7a0f2b9771279c9930160b6c770a60a0780b9838bf",
+      "size": 6367741
     },
     {
       "name": "ros_poster_pre_beta.jpg",
@@ -442,34 +442,34 @@
     {
       "name": "fps_diag.py",
       "target": "ros_local/ros_eternal/fps_diag.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fps_diag.py?v=296-3275b1bf",
-      "md5": "3275b1bf16fcc8ca7d2432070402b5bf",
-      "sha256": "9aaceb81786d0f9416876d70cfd5ec501e8df21208639ccd7e233938150d0d27",
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/fps_diag.py?v=344-efe8be71",
+      "md5": "efe8be71a439eee47b39fe5b2c3a1dcf",
+      "sha256": "1c64902cedcbaec5724f21f3effbe112ea4d34d2cc7ab4bb0dac2b6dbe63dbae",
       "size": 78646
     },
     {
       "name": "server_channel.py",
       "target": "ros_local/ros_eternal/server_channel.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/server_channel.py?v=ea2321a8",
-      "md5": "ea2321a81e45f7d19f00baff5eed288a",
-      "sha256": "e232edd2733d5d63c7380c5da81ddf0e3fdb2df002a5d300ac3926b26a60ac02",
-      "size": 58595
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/server_channel.py?v=346-0e0addec",
+      "md5": "0e0addec4ac8cdbd793cb772064300f2",
+      "sha256": "4dcbe5361b7e49c3682f51e9046b6977570e7636373aa16637e39f41475bd721",
+      "size": 58593
     },
     {
       "name": "vehicle_skin_wheel.py",
       "target": "ros_local/ros_eternal/vehicle_skin_wheel.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/vehicle_skin_wheel.py?v=7c6148cb",
-      "size": 147282,
-      "md5": "7c6148cb21967afacfe246b5d213fe70",
-      "sha256": "388e4fa9045a130fde4cebd8fdf153710828752c0190ac8b5a5d15cdb419b180"
+      "url": "https://dl.roseternal.com/mobile/patches/anticrash/vehicle_skin_wheel.py?v=347-011fbc25",
+      "size": 148958,
+      "md5": "011fbc2543d4d7ed7ebe1ba2ccde380b",
+      "sha256": "983d8f81812467c7ad1dd13e111368795a47c7aec931217b6a150069c35ffe44"
     },
     {
       "name": "ros_shield.py",
       "target": "ros_local/ros_eternal/ros_shield.py",
-      "url": "https://dl.roseternal.com/mobile/patches/anticrash/ros_shield.py?v=340-9d82f2d8",
-      "size": 44120,
-      "md5": "9d82f2d8b06ef1edb50133a9e84b245e",
-      "sha256": "4a1fb76b03f8e39050cbfe9d35aab541823acb1717976811df30258a832c3f52"
+      "url": "https://raw.githubusercontent.com/z1392m/rostest/main/ros_shield.py",
+      "size": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
       "name": "shader_default.npk",
@@ -488,5 +488,5 @@
       "size": 13767
     }
   ],
-  "version": "p336"
+  "version": "p347"
 }
